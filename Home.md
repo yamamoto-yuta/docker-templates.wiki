@@ -1,4 +1,4 @@
-# docker-templates
+# About
 
 Templates for Docker
 
