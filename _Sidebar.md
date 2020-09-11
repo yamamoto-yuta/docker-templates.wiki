@@ -1,6 +1,6 @@
 # [Home](home)
 
-# Languages
+# Images
 - [Python](python)
   - [base](python_base)
   - [jupyter-lab/jl-base](python_jupyter-lab_jl-base)
