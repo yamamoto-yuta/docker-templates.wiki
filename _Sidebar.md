@@ -2,7 +2,7 @@
 
 # Languages
 - [Python](python)
-  - [base](base(python))
+  - [base](python_base)
   - [jupyter-lab/jl-base](python_jupyter-lab_jl-base)
   - [jupyter-lab/jl-tensorboard](python_jupyter-lab_jl-tensorboard)
   - [jupyter-lab/jl-extensions](python_jupyter-lab_jl-extensions)
@@ -13,4 +13,4 @@
   - [jupyter-lab/jl-base](r_jupyter-lab_jl-base)
   - [jupyter-lab/jl-ts](r_jupyter-lab_jl-ts)
 - [Ubuntu](ubuntu)
-  - [base](base(ubuntu))
+  - [base](ubuntu_base)
