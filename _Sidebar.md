@@ -9,7 +9,7 @@
   - [jupyter-lab/jl-custom](python_jupyter-lab_jl-custom)
 - [R](R)
   - [r-studio/rs-base](r_r-studio_rs-base)
-  - [r-studio/rs-ts](r_r-studio/rs-ts)
+  - [r-studio/rs-ts](r_r-studio_rs-ts)
   - [jupyter-lab/jl-base](r_jupyter-lab_jl-base)
   - [jupyter-lab/jl-ts](r_jupyter-lab_jl-ts)
 - [Ubuntu](ubuntu)
