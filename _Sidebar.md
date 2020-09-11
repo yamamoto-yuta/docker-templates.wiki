@@ -1,7 +1,7 @@
-# [Home](Home)
+# [Home](home)
 
 # Languages
-- [Python](Python)
-  - [base](base)
+- [Python](python)
+  - [base](python/base)
 - [R](R)
-- [Ubuntu](Ubuntu)
+- [Ubuntu](ubuntu)
