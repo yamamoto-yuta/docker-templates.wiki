@@ -2,6 +2,6 @@
 
 # Languages
 - [Python](python)
-  - [base](python/base)
+  - [base](base(python))
 - [R](R)
 - [Ubuntu](ubuntu)
