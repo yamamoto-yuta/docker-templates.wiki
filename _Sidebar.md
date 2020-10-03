@@ -14,3 +14,4 @@
   - [jupyter-lab/jl-ts](r_jupyter-lab_jl-ts)
 - [Ubuntu](ubuntu)
   - [base](ubuntu_base)
+  - [gui](ubuntu_gui)
